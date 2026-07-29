@@ -1,31 +1,55 @@
-# Ibrahim Mohammed Adnan
+# Ibrahim Mohammed Adnan cv
 
-## Computer Engineering Student
+# Hi, I'm Ibrahim Mohammed Adnan 👋
 
-University of Technology – Baghdad
+### Computer Engineering Student | University of Technology, Baghdad
 
----
-
-## About Me
-
-Computer Engineering student interested in IT Support, ERP Systems, Embedded Systems, IoT, and Technical Support.
+I am a Computer Engineering student with practical experience in inventory management, ERP systems, cashier operations, and embedded systems development. I enjoy building IoT and Arduino projects and I'm interested in IT Support, ERP, and Technical Support.
 
 ---
 
-## Technical Skills
+## 🎓 Education
+
+- B.Sc. in Computer Engineering
+- University of Technology
+- Expected Graduation: 2027
+
+---
+
+## 💼 Work Experience
+
+### Cashier
+**Spinneys Iraq**
+*Feb 2026 – Present*
+
+### Cashier
+**99 Grill**
+*2025 – 2026*
+
+### Warehouse & Dashboard Officer / Quality Control
+**Toters Fresh**
+*2023 – 2025*
+
+### IT Trainee
+**Al-Suroor Information Technology**
+
+---
+
+## 🛠 Technical Skills
 
 - C++
 - SQL
 - Arduino
 - ESP32
-- Microsoft Office
+- IoT
 - ERP Systems
+- Microsoft Office
 - Inventory Management
 - Dashboard Reporting
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 - Smart Heartbeat Access System
 - IoT Fire Detection System
@@ -33,15 +57,24 @@ Computer Engineering student interested in IT Support, ERP Systems, Embedded Sys
 
 ---
 
-## Certifications
+## 📜 Certifications
 
 - Arduino Programming – Edraak
 - Electronics – Edraak
 
 ---
 
-## Contact
+## 🌐 Languages
+
+- Arabic (Native)
+- English (Good)
+
+---
+
+## 📫 Contact
 
 📧 Email: 2006ibraheem@gmail.com
-    phone:07838290096
+
+📱 Phone: +964 7838290096
+
 📍 Baghdad, Iraq
